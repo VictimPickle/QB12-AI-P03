@@ -1,0 +1,163 @@
+{
+  "products": {
+    "n_products": 948352,
+    "missing_counts": {
+      "id": 0,
+      "title_fa": 0,
+      "Rate": 0,
+      "Rate_cnt": 0,
+      "Category1": 0,
+      "Category2": 181346,
+      "Brand": 0,
+      "Price": 0,
+      "Seller": 174,
+      "Is_Fake": 0,
+      "min_price_last_month": 0,
+      "sub_category": 0
+    },
+    "missing_pct": {
+      "id": 0.0,
+      "title_fa": 0.0,
+      "Rate": 0.0,
+      "Rate_cnt": 0.0,
+      "Category1": 0.0,
+      "Category2": 19.12,
+      "Brand": 0.0,
+      "Price": 0.0,
+      "Seller": 0.02,
+      "Is_Fake": 0.0,
+      "min_price_last_month": 0.0,
+      "sub_category": 0.0
+    },
+    "n_brands": 8961,
+    "n_category1": 228,
+    "n_category2": 601,
+    "price_stats": {
+      "count": 948352.0,
+      "mean": 9145403.413447749,
+      "std": 51870108.850006476,
+      "min": 0.0,
+      "25%": 740000.0,
+      "50%": 1700000.0,
+      "75%": 4580000.0,
+      "max": 8499990000.0
+    },
+    "pct_fake": 5.03
+  },
+  "comments": {
+    "n_comments": 6152845,
+    "n_unique_products_reviewed": 331595,
+    "missing_counts": {
+      "id": 0,
+      "title": 0,
+      "body": 0,
+      "created_at": 0,
+      "rate": 0,
+      "recommendation_status": 0,
+      "is_buyer": 0,
+      "product_id": 0,
+      "advantages": 0,
+      "disadvantages": 0,
+      "likes": 0,
+      "dislikes": 0,
+      "seller_title": 301972,
+      "seller_code": 301972,
+      "true_to_size_rate": 6062130,
+      "created_at_raw": 0
+    },
+    "missing_pct": {
+      "id": 0.0,
+      "title": 0.0,
+      "body": 0.0,
+      "created_at": 0.0,
+      "rate": 0.0,
+      "recommendation_status": 0.0,
+      "is_buyer": 0.0,
+      "product_id": 0.0,
+      "advantages": 0.0,
+      "disadvantages": 0.0,
+      "likes": 0.0,
+      "dislikes": 0.0,
+      "seller_title": 4.91,
+      "seller_code": 4.91,
+      "true_to_size_rate": 98.53,
+      "created_at_raw": 0.0
+    },
+    "recommendation_status_distribution": {
+      "recommended": 4160689,
+      "no_idea": 1487690,
+      "not_recommended": 504466
+    },
+    "recommendation_status_pct": {
+      "recommended": 67.62,
+      "no_idea": 24.18,
+      "not_recommended": 8.2
+    }
+  },
+  "reviews_per_product": {
+    "count_series_describe": {
+      "count": 331595.0,
+      "mean": 18.55530089416306,
+      "std": 40.89955963858354,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 4.0,
+      "75%": 13.0,
+      "max": 233.0
+    },
+    "percentiles": {
+      "p50": 4.0,
+      "p75": 13.0,
+      "p90": 46.0,
+      "p95": 110.0,
+      "p99": 200.0
+    },
+    "n_products_with_1_review": 91982,
+    "n_products_with_ge_10_reviews": 98048
+  },
+  "recommendation_rate_by_product": {
+    "rate_describe": {
+      "count": 331595.0,
+      "mean": 0.6069522530366797,
+      "std": 0.34119459799829743,
+      "min": 0.0,
+      "25%": 0.42857142857142855,
+      "50%": 0.6666666666666666,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "n_products_with_extreme_rate_and_le_3_reviews": 127034,
+    "note": "127034 محصول با ۳ نظر یا کمتر نرخ پیشنهاد ۰٪ یا ۱۰۰٪ دارند؛ این نمونه‌ها برای رتبه‌بندی مستقیم بر اساس نرخ خام قابل اعتماد نیستند و باید با روشی مثل Wilson score تعدیل شوند."
+  },
+  "disadvantage_text_length": {
+    "length_describe": {
+      "count": 6152845.0,
+      "mean": 1.4410938354533553,
+      "std": 8.37874169346671,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 822.0
+    },
+    "pct_empty": 93.31
+  },
+  "suggested_thresholds": {
+    "high_volume_review_threshold": {
+      "value": 13.0,
+      "reasoning": "صدک ۷۵ام تعداد نظر در سطح محصول. محصولاتی که در این صدک یا بالاتر قرار دارند «حجم نظر بالا» تلقی می‌شوند؛ این تعریف نسبی است و با تغییر داده به‌روز می‌شود."
+    },
+    "very_high_volume_review_threshold": {
+      "value": 46.0,
+      "reasoning": "صدک ۹۰ام؛ به عنوان آستانه‌ی جایگزین سخت‌گیرانه‌تر پیشنهاد می‌شود."
+    },
+    "min_reviews_for_reliable_product_rate": {
+      "value": 10.0,
+      "reasoning": "قاعده‌ی رایج آماری (rule of thumb): برای این‌که تخمین نسبت با فاصله‌ی اطمینان قابل‌قبول همراه باشد، حداقل ~۱۰ مشاهده لازم است. زیر این آستانه، Wilson lower bound به‌جای نرخ خام گزارش می‌شود."
+    },
+    "min_reviews_per_brand": {
+      "value": 30.0,
+      "reasoning": "داده‌ی برند کافی برای EDA موجود نبود؛ مقدار پیش‌فرض محافظه‌کارانه استفاده شد."
+    }
+  }
+}

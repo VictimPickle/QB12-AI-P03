@@ -1,0 +1,105 @@
+{
+  "n_products_observed": 948352,
+  "n_comments_observed": 6152845,
+  "product_columns_present": [
+    "id",
+    "title_fa",
+    "Rate",
+    "Rate_cnt",
+    "Category1",
+    "Category2",
+    "Brand",
+    "Price",
+    "Seller",
+    "Is_Fake",
+    "min_price_last_month",
+    "sub_category"
+  ],
+  "comment_columns_present": [
+    "id",
+    "title",
+    "body",
+    "created_at",
+    "rate",
+    "recommendation_status",
+    "is_buyer",
+    "product_id",
+    "advantages",
+    "disadvantages",
+    "likes",
+    "dislikes",
+    "seller_title",
+    "seller_code",
+    "true_to_size_rate",
+    "created_at_raw"
+  ],
+  "referential_integrity": {
+    "n_matched": 6152845,
+    "n_unmatched": 0,
+    "pct_matched": 100.0,
+    "note": "اگر این نمونه، زیرمجموعه‌ی مشترک از یک join نباشد (بلکه دو نمونه‌ی مستقل از دو جدول)، درصد تطابق پایین انتظار می‌رود و نباید به‌عنوان کیفیت داده‌ی کل دیتاست تفسیر شود."
+  },
+  "products_Rate_scale": {
+    "observed_min": 0.0,
+    "observed_max": 100.0,
+    "scale_hint": "به احتمال زیاد مقیاس ۰ تا ۱۰۰ (شبیه درصد رضایت)، نه ستاره‌ی ۰ تا ۵",
+    "note": "این مقیاس مجزا از comments.recommendation_status است و نباید برای محاسبه‌ی نرخ پیشنهاد استفاده شود."
+  },
+  "comments_rate_range": {
+    "observed_min": 0.0,
+    "observed_max": 2500.0
+  },
+  "Rate_cnt_describe": {
+    "count": 948352.0,
+    "mean": 17.679898392158186,
+    "std": 189.7472348199125,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 2.0,
+    "max": 30438.0
+  },
+  "Is_Fake_dtype": "bool",
+  "Is_Fake_unique_values": [
+    "False",
+    "True"
+  ],
+  "Category2_missing_pct": 19.12,
+  "is_buyer_distribution": {
+    "True": 5850873,
+    "False": 301972
+  },
+  "recommendation_status_distribution_observed": {
+    "recommended": 4160689,
+    "no_idea": 1487690,
+    "not_recommended": 504466
+  },
+  "true_to_size_rate_unique_observed": [
+    "fit",
+    "small",
+    "big",
+    "tooSmall",
+    "tooBig"
+  ],
+  "true_to_size_rate_missing_pct": 98.53,
+  "advantages_format": {
+    "n_missing": 0,
+    "n_bracket_list_like": 0,
+    "n_plain_string": 6152845
+  },
+  "disadvantages_format": {
+    "n_missing": 0,
+    "n_bracket_list_like": 0,
+    "n_plain_string": 6152845
+  },
+  "created_at_format": {
+    "sample_values": [
+      "23 شهریور 1402",
+      "16 تیر 1399",
+      "26 مرداد 1401",
+      "28 اسفند 1399",
+      "12 شهریور 1402"
+    ],
+    "note": "این مقادیر رشته‌ی تاریخ شمسی/جلالی فارسی هستند (مثل «۲۳ شهریور ۱۴۰۲»)، نه تاریخ میلادی. pd.to_datetime بدون تبدیل صریح جلالی->میلادی همه را NaT می‌کند."
+  }
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+data/
+*.parquet
+*.csv
+
+*.pt
+*.bin
+*.safetensors
+*.joblib
+checkpoints/
+checkpoints_final/
+bert_best_model/
+bert_best_model_final/
+
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
