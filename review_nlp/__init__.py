@@ -1,0 +1,1 @@
+"""Persian review recommendation classification."""

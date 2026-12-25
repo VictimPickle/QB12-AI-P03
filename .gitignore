@@ -26,3 +26,5 @@ logs/
 # IDE
 .vscode/
 .idea/
+
+runs/
